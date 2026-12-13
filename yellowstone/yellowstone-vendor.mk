@@ -23,7 +23,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/bin/crash-check-arm:$(TARGET_COPY_OUT_VENDOR)/bin/crash-check-arm \
     vendor/google/yellowstone/proprietary/vendor/bin/downloader:$(TARGET_COPY_OUT_VENDOR)/bin/downloader \
     vendor/google/yellowstone/proprietary/vendor/bin/glgps_nvidiaTegra2android:$(TARGET_COPY_OUT_VENDOR)/bin/glgps_nvidiaTegra2android \
-    vendor/google/yellowstone/proprietary/vendor/bin/gps_select.sh:$(TARGET_COPY_OUT_VENDOR)/bin/gps_select.sh \
     vendor/google/yellowstone/proprietary/vendor/bin/hdcp_test:$(TARGET_COPY_OUT_VENDOR)/bin/hdcp_test \
     vendor/google/yellowstone/proprietary/vendor/bin/icera-crashlogs:$(TARGET_COPY_OUT_VENDOR)/bin/icera-crashlogs \
     vendor/google/yellowstone/proprietary/vendor/bin/icera-feedback:$(TARGET_COPY_OUT_VENDOR)/bin/icera-feedback \
