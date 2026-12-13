@@ -33,7 +33,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/bin/tlk_daemon:$(TARGET_COPY_OUT_VENDOR)/bin/tlk_daemon \
     vendor/google/yellowstone/proprietary/vendor/bin/tsechdcp_test:$(TARGET_COPY_OUT_VENDOR)/bin/tsechdcp_test \
     vendor/google/yellowstone/proprietary/vendor/bin/ussrd:$(TARGET_COPY_OUT_VENDOR)/bin/ussrd \
-    vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341.hcd:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341.hcd \
     vendor/google/yellowstone/proprietary/vendor/firmware/gk20a/NETB_img.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gk20a/NETB_img.bin \
     vendor/google/yellowstone/proprietary/vendor/firmware/gk20a/fecs.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gk20a/fecs.bin \
     vendor/google/yellowstone/proprietary/vendor/firmware/gk20a/gpccs.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gk20a/gpccs.bin \
@@ -143,11 +142,17 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/etc/ril_atc.config:system/etc/ril_atc.config \
     vendor/google/yellowstone/proprietary/framework/libtango_device.jar:system/framework/libtango_device.jar \
     vendor/google/yellowstone/proprietary/framework/libtango_device2.jar:system/framework/libtango_device2.jar \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/camera.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/camera.tegra.so \
     vendor/google/yellowstone/proprietary/lib/hw/ts.default.so:system/lib/hw/ts.default.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libcamera_metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libcamera_metadata.so \
     vendor/google/yellowstone/proprietary/lib/libcxsparse.so:system/lib/libcxsparse.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libcxsparse.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libcxsparse.so \
     vendor/google/yellowstone/proprietary/lib/libjpegnv.so:system/lib/libjpegnv.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libjpegnv.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libjpegnv.so \
     vendor/google/yellowstone/proprietary/lib/libmplmpu.so:system/lib/libmplmpu.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libopencv24_tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libopencv24_tegra.so \
     vendor/google/yellowstone/proprietary/lib/libpowerservice_client.so:system/lib/libpowerservice_client.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libpowerservice_client.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libpowerservice_client.so \
     vendor/google/yellowstone/proprietary/lib/librm31080.so:system/lib/librm31080.so \
     vendor/google/yellowstone/proprietary/lib/librm_ts_service.so:system/lib/librm_ts_service.so \
     vendor/google/yellowstone/proprietary/lib/libsensors.base.so:system/lib/libsensors.base.so \
@@ -161,6 +166,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/lib/libtango_service_library.so:system/lib/libtango_service_library.so \
     vendor/google/yellowstone/proprietary/lib/libtango_utility_lib.so:system/lib/libtango_utility_lib.so \
     vendor/google/yellowstone/proprietary/lib/libtango_ux_internal_support_library.so:system/lib/libtango_ux_internal_support_library.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libtbb.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libtbb.so \
     vendor/google/yellowstone/proprietary/lib/para_10_02_00_10.so:system/lib/para_10_02_00_10.so \
     vendor/google/yellowstone/proprietary/lib/para_10_02_00_20.so:system/lib/para_10_02_00_20.so \
     vendor/google/yellowstone/proprietary/lib/para_10_02_00_b0.so:system/lib/para_10_02_00_b0.so \
@@ -186,6 +192,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/lib/para_12_01_02_a0.so:system/lib/para_12_01_02_a0.so \
     vendor/google/yellowstone/proprietary/lib/para_12_01_03_a0.so:system/lib/para_12_01_03_a0.so \
     vendor/google/yellowstone/proprietary/lib/sensors.tegra.so:system/lib/sensors.tegra.so \
+    vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341.hcd:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341.hcd \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_I2C_NCD_Signed_configdata.ncd:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_I2C_NCD_Signed_configdata.ncd \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_PreI2C_NCD_Signed_configdata.._.ncd:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_PreI2C_NCD_Signed_configdata.._.ncd \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341/fw_bcmdhd.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341/fw_bcmdhd.bin \
@@ -199,11 +206,36 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/firmware/icera/secondary_boot.wrapped:$(TARGET_COPY_OUT_VENDOR)/firmware/icera/secondary_boot.wrapped \
     vendor/google/yellowstone/proprietary/vendor/indelible/sensor_hub_tgt.bin:$(TARGET_COPY_OUT_VENDOR)/indelible/sensor_hub_tgt.bin \
     vendor/google/yellowstone/proprietary/vendor/lib/libardrv_dynamic.so:$(TARGET_COPY_OUT_VENDOR)/lib/libardrv_dynamic.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libardrv_dynamic.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libardrv_dynamic.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libcuda.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libcuda.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libfcamdng.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libfcamdng.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvavp.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvavp.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libnvcam_imageencoder.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvcam_imageencoder.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvcam_imageencoder.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvcam_imageencoder.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libnvcamerahdr.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvcamerahdr.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvcamerahdr.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvcamerahdr.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvcamerahdr_v3.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvcamerahdr_v3.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libnvcamerahdr_v3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvcamerahdr_v3.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libnvcameratools.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvcameratools.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvcms.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvcms.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libnvcontrol_jni.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvcontrol_jni.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvddk_2d_v2.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvddk_2d_v2.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvddk_vic.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvddk_vic.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvfusebypass.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvfusebypass.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvgr.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libnvisp_v3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvisp_v3.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvisp_v3.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvisp_v3.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvmm.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvmm.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvmm_camera_v3.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvmm_camera_v3.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvmm_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvmm_utils.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvodm_imager.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvodm_imager.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvodm_query.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvodm_query.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvos.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvos.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvrm.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvrm.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvrm_graphics.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvrm_graphics.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libnvsm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvsm.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvsm.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvsm.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvtvmr.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvtvmr.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvvicsi_v3.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvvicsi_v3.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libphs.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libphs.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libpowerservice.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpowerservice.so
