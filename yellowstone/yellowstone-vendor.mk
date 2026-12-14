@@ -19,6 +19,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/bin/rm_ts_server:system/bin/rm_ts_server \
     vendor/google/yellowstone/proprietary/bin/sensorhubd:system/bin/sensorhubd \
     vendor/google/yellowstone/proprietary/bin/sh_updater:system/bin/sh_updater \
+    vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341.hcd:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341.hcd \
     vendor/google/yellowstone/proprietary/etc/firmware/tegra12x/nvhost_tsec.fw:system/etc/firmware/tegra12x/nvhost_tsec.fw \
     vendor/google/yellowstone/proprietary/etc/firmware/tegra12x_xusb_firmware:system/etc/firmware/tegra12x_xusb_firmware \
     vendor/google/yellowstone/proprietary/etc/hdcpsrm/hdcp1x.srm:system/etc/hdcpsrm/hdcp1x.srm \
@@ -29,6 +30,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/framework/libtango_device.jar:system/framework/libtango_device.jar \
     vendor/google/yellowstone/proprietary/framework/libtango_device2.jar:system/framework/libtango_device2.jar \
     vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/camera.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/camera.tegra.so \
+    vendor/google/yellowstone/proprietary/lib/sensors.tegra.so:system/lib/sensors.tegra.so \
     vendor/google/yellowstone/proprietary/lib/hw/ts.default.so:system/lib/hw/ts.default.so \
     vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libcamera_metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libcamera_metadata.so \
     vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libcxsparse.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libcxsparse.so \
@@ -43,8 +45,8 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/lib/librm_ts_service.so:system/lib/librm_ts_service.so \
     vendor/google/yellowstone/proprietary/lib/libsensors.base.so:system/lib/libsensors.base.so \
     vendor/google/yellowstone/proprietary/lib/libsensors.iio.lights.so:system/lib/libsensors.iio.lights.so \
-    vendor/google/yellowstone/proprietary/lib/libtango_client_api.so.0:system/lib/libtango_client_api.so.0 \
     vendor/google/yellowstone/proprietary/lib/libtango_client_api.so:system/lib/libtango_client_api.so \
+    vendor/google/yellowstone/proprietary/lib/libtango_client_api.so.0:system/lib/libtango_client_api.so.0 \
     vendor/google/yellowstone/proprietary/lib/libtango_core.so:system/lib/libtango_core.so \
     vendor/google/yellowstone/proprietary/lib/libtango_hal.so:system/lib/libtango_hal.so \
     vendor/google/yellowstone/proprietary/lib/libtango_hal_grosbag.so:system/lib/libtango_hal_grosbag.so \
@@ -77,7 +79,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/lib/para_12_01_01_a0.so:system/lib/para_12_01_01_a0.so \
     vendor/google/yellowstone/proprietary/lib/para_12_01_02_a0.so:system/lib/para_12_01_02_a0.so \
     vendor/google/yellowstone/proprietary/lib/para_12_01_03_a0.so:system/lib/para_12_01_03_a0.so \
-    vendor/google/yellowstone/proprietary/lib/sensors.tegra.so:system/lib/sensors.tegra.so \
     vendor/google/yellowstone/proprietary/vendor/bin/crash-check-arm:$(TARGET_COPY_OUT_VENDOR)/bin/crash-check-arm \
     vendor/google/yellowstone/proprietary/vendor/bin/downloader:$(TARGET_COPY_OUT_VENDOR)/bin/downloader \
     vendor/google/yellowstone/proprietary/vendor/bin/glgps_nvidiaTegra2android:$(TARGET_COPY_OUT_VENDOR)/bin/glgps_nvidiaTegra2android \
@@ -91,7 +92,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/bin/tlk_daemon:$(TARGET_COPY_OUT_VENDOR)/bin/tlk_daemon \
     vendor/google/yellowstone/proprietary/vendor/bin/tsechdcp_test:$(TARGET_COPY_OUT_VENDOR)/bin/tsechdcp_test \
     vendor/google/yellowstone/proprietary/vendor/bin/ussrd:$(TARGET_COPY_OUT_VENDOR)/bin/ussrd \
-    vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341.hcd:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341.hcd \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_I2C_NCD_Signed_configdata.ncd:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_I2C_NCD_Signed_configdata.ncd \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_PreI2C_NCD_Signed_configdata.._.ncd:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_PreI2C_NCD_Signed_configdata.._.ncd \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341/fw_bcmdhd.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341/fw_bcmdhd.bin \
