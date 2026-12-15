@@ -150,7 +150,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/lib/libnvcapclk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvcapclk.so \
     vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvcms.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvcms.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libnvcontrol_jni.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvcontrol_jni.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libnvcpl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvcpl.so \
     vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvddk_2d_v2.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvddk_2d_v2.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libnvddk_2d_v2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvddk_2d_v2.so \
     vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvddk_vic.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvddk_vic.so \
