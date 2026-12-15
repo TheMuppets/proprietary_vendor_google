@@ -42,6 +42,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/lib/libopencv24_tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/libopencv24_tegra.so \
     vendor/google/yellowstone/proprietary/lib/libpowerservice_client.so:system/lib/libpowerservice_client.so \
     vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libpowerservice_client.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libpowerservice_client.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/libprotobuf-cpp-full-v23.so:$(TARGET_COPY_OUT_VENDOR)/lib/libprotobuf-cpp-full-v23.so \
     vendor/google/yellowstone/proprietary/lib/librm31080.so:system/lib/librm31080.so \
     vendor/google/yellowstone/proprietary/lib/librm_ts_service.so:system/lib/librm_ts_service.so \
     vendor/google/yellowstone/proprietary/lib/libsensors.base.so:system/lib/libsensors.base.so \
