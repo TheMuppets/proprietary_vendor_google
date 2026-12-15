@@ -28,8 +28,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/etc/hdcpsrm/hdcp2xtest.srm:system/etc/hdcpsrm/hdcp2xtest.srm \
     vendor/google/yellowstone/proprietary/etc/nvram_43341_rev4.txt:system/etc/nvram_43341_rev4.txt \
     vendor/google/yellowstone/proprietary/etc/ril_atc.config:system/etc/ril_atc.config \
-    vendor/google/yellowstone/proprietary/framework/libtango_device.jar:system/framework/libtango_device.jar \
-    vendor/google/yellowstone/proprietary/framework/libtango_device2.jar:system/framework/libtango_device2.jar \
     vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/camera.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/camera.tegra.so \
     vendor/google/yellowstone/proprietary/vendor/lib/hw/gps.brcm.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/gps.brcm.so \
     vendor/google/yellowstone/proprietary/lib/sensors.tegra.so:system/lib/sensors.tegra.so \
@@ -48,15 +46,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/lib/librm_ts_service.so:system/lib/librm_ts_service.so \
     vendor/google/yellowstone/proprietary/lib/libsensors.base.so:system/lib/libsensors.base.so \
     vendor/google/yellowstone/proprietary/lib/libsensors.iio.lights.so:system/lib/libsensors.iio.lights.so \
-    vendor/google/yellowstone/proprietary/lib/libtango_client_api.so.0:system/lib/libtango_client_api.so.0 \
-    vendor/google/yellowstone/proprietary/lib/libtango_client_api.so:system/lib/libtango_client_api.so \
-    vendor/google/yellowstone/proprietary/lib/libtango_core.so:system/lib/libtango_core.so \
-    vendor/google/yellowstone/proprietary/lib/libtango_hal.so:system/lib/libtango_hal.so \
-    vendor/google/yellowstone/proprietary/lib/libtango_hal_grosbag.so:system/lib/libtango_hal_grosbag.so \
-    vendor/google/yellowstone/proprietary/lib/libtango_navigation_service.so:system/lib/libtango_navigation_service.so \
-    vendor/google/yellowstone/proprietary/lib/libtango_service_library.so:system/lib/libtango_service_library.so \
-    vendor/google/yellowstone/proprietary/lib/libtango_utility_lib.so:system/lib/libtango_utility_lib.so \
-    vendor/google/yellowstone/proprietary/lib/libtango_ux_internal_support_library.so:system/lib/libtango_ux_internal_support_library.so \
     vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libtbb.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libtbb.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libtbb.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtbb.so \
     vendor/google/yellowstone/proprietary/lib/para_10_02_00_10.so:system/lib/para_10_02_00_10.so \
