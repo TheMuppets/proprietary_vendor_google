@@ -84,6 +84,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/molly/proprietary/lib/libnvwinsys.so:system/lib/libnvwinsys.so \
     vendor/google/molly/proprietary/lib/libnvwsi.so:system/lib/libnvwsi.so \
     vendor/google/molly/proprietary/lib/liboemcrypto.so:system/lib/liboemcrypto.so \
+    vendor/google/molly/proprietary/vendor/lib/libprotobuf-cpp-full-v23.so:$(TARGET_COPY_OUT_VENDOR)/lib/libprotobuf-cpp-full-v23.so \
     vendor/google/molly/proprietary/lib/libstagefrighthw.so:system/lib/libstagefrighthw.so \
     vendor/google/molly/proprietary/lib/libstlport.so:system/lib/libstlport.so \
     vendor/google/molly/proprietary/lib/libtf_crypto_sst.so:system/lib/libtf_crypto_sst.so \
