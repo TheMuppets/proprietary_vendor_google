@@ -204,8 +204,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libnvvicsi_v3.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libnvvicsi_v3.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libnvvicsi_v3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvvicsi_v3.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libnvwsi.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvwsi.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libphs.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libphs.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libphs.so:$(TARGET_COPY_OUT_VENDOR)/lib/libphs.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libpowerservice.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpowerservice.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libril-icera.so:$(TARGET_COPY_OUT_VENDOR)/lib/libril-icera.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libstagefright_hdcp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libstagefright_hdcp.so \
