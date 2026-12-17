@@ -14,9 +14,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341.hcd:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341.hcd \
     vendor/google/yellowstone/proprietary/etc/firmware/tegra12x/nvhost_tsec.fw:$(TARGET_COPY_OUT_SYSTEM)/etc/firmware/tegra12x/nvhost_tsec.fw \
     vendor/google/yellowstone/proprietary/etc/firmware/tegra12x_xusb_firmware:$(TARGET_COPY_OUT_SYSTEM)/etc/firmware/tegra12x_xusb_firmware \
-    vendor/google/yellowstone/proprietary/etc/hdcpsrm/hdcp1x.srm:$(TARGET_COPY_OUT_SYSTEM)/etc/hdcpsrm/hdcp1x.srm \
-    vendor/google/yellowstone/proprietary/etc/hdcpsrm/hdcp2x.srm:$(TARGET_COPY_OUT_SYSTEM)/etc/hdcpsrm/hdcp2x.srm \
-    vendor/google/yellowstone/proprietary/etc/hdcpsrm/hdcp2xtest.srm:$(TARGET_COPY_OUT_SYSTEM)/etc/hdcpsrm/hdcp2xtest.srm \
     vendor/google/yellowstone/proprietary/etc/nvram_43341_rev4.txt:$(TARGET_COPY_OUT_SYSTEM)/etc/nvram_43341_rev4.txt \
     vendor/google/yellowstone/proprietary/etc/ril_atc.config:$(TARGET_COPY_OUT_SYSTEM)/etc/ril_atc.config \
     vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/camera.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/camera.tegra.so \
@@ -77,6 +74,9 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/bin/ss_status:$(TARGET_COPY_OUT_VENDOR)/bin/ss_status \
     vendor/google/yellowstone/proprietary/vendor/bin/tlk_daemon:$(TARGET_COPY_OUT_VENDOR)/bin/tlk_daemon \
     vendor/google/yellowstone/proprietary/vendor/bin/tsechdcp_test:$(TARGET_COPY_OUT_VENDOR)/bin/tsechdcp_test \
+    vendor/google/yellowstone/proprietary/vendor/etc/hdcpsrm/hdcp1x.srm:$(TARGET_COPY_OUT_VENDOR)/etc/hdcpsrm/hdcp1x.srm \
+    vendor/google/yellowstone/proprietary/vendor/etc/hdcpsrm/hdcp2x.srm:$(TARGET_COPY_OUT_VENDOR)/etc/hdcpsrm/hdcp2x.srm \
+    vendor/google/yellowstone/proprietary/vendor/etc/hdcpsrm/hdcp2xtest.srm:$(TARGET_COPY_OUT_VENDOR)/etc/hdcpsrm/hdcp2xtest.srm \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_I2C_NCD_Signed_configdata.ncd:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_I2C_NCD_Signed_configdata.ncd \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_PreI2C_NCD_Signed_configdata.._.ncd:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_PreI2C_NCD_Signed_configdata.._.ncd \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341/fw_bcmdhd.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341/fw_bcmdhd.bin \
