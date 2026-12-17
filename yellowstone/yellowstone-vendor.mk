@@ -30,7 +30,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/lib/libopencv24_tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/libopencv24_tegra.so \
     vendor/google/yellowstone/proprietary/lib/libpowerservice_client.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libpowerservice_client.so \
     vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libpowerservice_client.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libpowerservice_client.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libprotobuf-cpp-full-v23.so:$(TARGET_COPY_OUT_VENDOR)/lib/libprotobuf-cpp-full-v23.so \
     vendor/google/yellowstone/proprietary/lib/librm31080.so:$(TARGET_COPY_OUT_SYSTEM)/lib/librm31080.so \
     vendor/google/yellowstone/proprietary/lib/librm_ts_service.so:$(TARGET_COPY_OUT_SYSTEM)/lib/librm_ts_service.so \
     vendor/google/yellowstone/proprietary/lib/libsensors.base.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libsensors.base.so \
@@ -64,6 +63,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/bin/crash-check-arm:$(TARGET_COPY_OUT_VENDOR)/bin/crash-check-arm \
     vendor/google/yellowstone/proprietary/vendor/bin/downloader:$(TARGET_COPY_OUT_VENDOR)/bin/downloader \
     vendor/google/yellowstone/proprietary/vendor/bin/hdcp_test:$(TARGET_COPY_OUT_VENDOR)/bin/hdcp_test \
+    vendor/google/yellowstone/proprietary/vendor/bin/hw/android.hardware.drm@1.3-service.widevine:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.drm@1.3-service.widevine \
     vendor/google/yellowstone/proprietary/vendor/bin/icera-crashlogs:$(TARGET_COPY_OUT_VENDOR)/bin/icera-crashlogs \
     vendor/google/yellowstone/proprietary/vendor/bin/icera-feedback:$(TARGET_COPY_OUT_VENDOR)/bin/icera-feedback \
     vendor/google/yellowstone/proprietary/vendor/bin/icera-loader:$(TARGET_COPY_OUT_VENDOR)/bin/icera-loader \
@@ -77,6 +77,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/etc/hdcpsrm/hdcp1x.srm:$(TARGET_COPY_OUT_VENDOR)/etc/hdcpsrm/hdcp1x.srm \
     vendor/google/yellowstone/proprietary/vendor/etc/hdcpsrm/hdcp2x.srm:$(TARGET_COPY_OUT_VENDOR)/etc/hdcpsrm/hdcp2x.srm \
     vendor/google/yellowstone/proprietary/vendor/etc/hdcpsrm/hdcp2xtest.srm:$(TARGET_COPY_OUT_VENDOR)/etc/hdcpsrm/hdcp2xtest.srm \
+    vendor/google/yellowstone/proprietary/vendor/etc/init/android.hardware.drm@1.3-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.3-service.widevine.rc \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_I2C_NCD_Signed_configdata.ncd:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_I2C_NCD_Signed_configdata.ncd \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_PreI2C_NCD_Signed_configdata.._.ncd:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_PreI2C_NCD_Signed_configdata.._.ncd \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341/fw_bcmdhd.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341/fw_bcmdhd.bin \
@@ -111,7 +112,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/lib/hw/hwcomposer.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/hwcomposer.tegra.so \
     vendor/google/yellowstone/proprietary/vendor/lib/hw/memtrack.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/memtrack.tegra.so \
     vendor/google/yellowstone/proprietary/vendor/lib/hw/vulkan.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/vulkan.tegra.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libWVStreamControlAPI_L1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libWVStreamControlAPI_L1.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libaffinitydaemon.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaffinitydaemon.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libardrv_dynamic.so:$(TARGET_COPY_OUT_VENDOR)/lib/libardrv_dynamic.so \
     vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libardrv_dynamic.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libardrv_dynamic.so \
@@ -199,9 +199,9 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/lib/libtlk_secure_hdcp_up.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtlk_secure_hdcp_up.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libtsec_wrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtsec_wrapper.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libtsechdcp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtsechdcp.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libwvm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwvm.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/mediadrm/libwvdrmengine.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediadrm/libwvdrmengine.so \
+    vendor/google/yellowstone/proprietary/vendor/lib/libwvhidl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwvhidl.so \
     vendor/google/yellowstone/proprietary/vendor/lib/soundfx/libnvvisualizer.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libnvvisualizer.so
 
 PRODUCT_PACKAGES += \
-    libnvos
+    libnvos \
+    manifest_android.hardware.drm@1.3-service.widevine
