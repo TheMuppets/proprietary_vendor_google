@@ -77,7 +77,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/bin/ss_status:$(TARGET_COPY_OUT_VENDOR)/bin/ss_status \
     vendor/google/yellowstone/proprietary/vendor/bin/tlk_daemon:$(TARGET_COPY_OUT_VENDOR)/bin/tlk_daemon \
     vendor/google/yellowstone/proprietary/vendor/bin/tsechdcp_test:$(TARGET_COPY_OUT_VENDOR)/bin/tsechdcp_test \
-    vendor/google/yellowstone/proprietary/vendor/bin/ussrd:$(TARGET_COPY_OUT_VENDOR)/bin/ussrd \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_I2C_NCD_Signed_configdata.ncd:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_I2C_NCD_Signed_configdata.ncd \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_PreI2C_NCD_Signed_configdata.._.ncd:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341/BCM43341NFCB0_002.001.009.0031.0059_Generic_PreI2C_NCD_Signed_configdata.._.ncd \
     vendor/google/yellowstone/proprietary/vendor/firmware/bcm43341/fw_bcmdhd.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/bcm43341/fw_bcmdhd.bin \
@@ -120,16 +119,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/lib/libcuda.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcuda.so \
     vendor/google/yellowstone/proprietary/vendor/lib/camera-kk/libfcamdng.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera-kk/libfcamdng.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libglcore.so:$(TARGET_COPY_OUT_VENDOR)/lib/libglcore.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libgov_boot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgov_boot.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libgov_camera.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgov_camera.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libgov_force.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgov_force.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libgov_generic.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgov_generic.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libgov_gpucompute.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgov_gpucompute.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libgov_graphics.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgov_graphics.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libgov_il.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgov_il.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libgov_spincircle.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgov_spincircle.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libgov_tbc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgov_tbc.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libgov_ui.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgov_ui.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libim501.so:$(TARGET_COPY_OUT_VENDOR)/lib/libim501.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libnvRSCompiler.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvRSCompiler.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libnvRSDriver.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvRSDriver.so \
@@ -210,7 +199,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/yellowstone/proprietary/vendor/lib/libtlk_secure_hdcp_up.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtlk_secure_hdcp_up.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libtsec_wrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtsec_wrapper.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libtsechdcp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtsechdcp.so \
-    vendor/google/yellowstone/proprietary/vendor/lib/libussrd.so:$(TARGET_COPY_OUT_VENDOR)/lib/libussrd.so \
     vendor/google/yellowstone/proprietary/vendor/lib/libwvm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwvm.so \
     vendor/google/yellowstone/proprietary/vendor/lib/mediadrm/libwvdrmengine.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediadrm/libwvdrmengine.so \
     vendor/google/yellowstone/proprietary/vendor/lib/soundfx/libnvvisualizer.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libnvvisualizer.so
