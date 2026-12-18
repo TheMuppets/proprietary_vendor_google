@@ -40,8 +40,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/molly/proprietary/lib/libGLESv1_CM_tegra_impl.so:system/lib/libGLESv1_CM_tegra_impl.so \
     vendor/google/molly/proprietary/lib/libGLESv2_tegra_impl.so:system/lib/libGLESv2_tegra_impl.so \
     vendor/google/molly/proprietary/lib/libardrv_dynamic.so:system/lib/libardrv_dynamic.so \
-    vendor/google/molly/proprietary/lib/libatv_uinputbridge.so:system/lib/libatv_uinputbridge.so \
-    vendor/google/molly/proprietary/priv-app/AtvRemoteService/lib/arm/libatv_uinputbridge.so:system/priv-app/AtvRemoteService/lib/arm/libatv_uinputbridge.so \
     vendor/google/molly/proprietary/lib/libaudioavp.so:system/lib/libaudioavp.so \
     vendor/google/molly/proprietary/lib/libcgdrv.so:system/lib/libcgdrv.so \
     vendor/google/molly/proprietary/lib/libcplconnectclient.so:system/lib/libcplconnectclient.so \
@@ -105,13 +103,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     libnvos \
     libremotecontrolservice \
-    LeanbackIme \
     TungstenLEDService \
-    AtvRemoteService \
     GamepadPairingService \
     GlobalKeyInterceptor \
-    LeanbackLauncher \
     Overscan \
     RemoteControlService \
-    TV \
     com.google.widevine.software.drm
