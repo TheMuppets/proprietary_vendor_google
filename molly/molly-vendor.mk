@@ -1,4 +1,4 @@
-# Copyright (C) 2020-2025 The LineageOS Project
+# Copyright (C) 2020-2026 The LineageOS Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -93,15 +93,15 @@ PRODUCT_COPY_FILES += \
     vendor/google/molly/proprietary/lib/libtsec_wrapper.so:system/lib/libtsec_wrapper.so \
     vendor/google/molly/proprietary/lib/libtsechdcp.so:system/lib/libtsechdcp.so \
     vendor/google/molly/proprietary/lib/libtungsten_led.so:system/lib/libtungsten_led.so \
-    vendor/google/molly/proprietary/vendor/firmware/mrvl/sd8797_uapsta.bin:system/vendor/firmware/mrvl/sd8797_uapsta.bin \
-    vendor/google/molly/proprietary/vendor/firmware/mrvl/txpower_JP.bin:system/vendor/firmware/mrvl/txpower_JP.bin \
-    vendor/google/molly/proprietary/vendor/firmware/mrvl/txpower_US.bin:system/vendor/firmware/mrvl/txpower_US.bin \
-    vendor/google/molly/proprietary/vendor/lib/drm/libdrmwvmplugin.so:system/vendor/lib/drm/libdrmwvmplugin.so \
-    vendor/google/molly/proprietary/vendor/lib/libWVStreamControlAPI_L1.so:system/vendor/lib/libWVStreamControlAPI_L1.so \
-    vendor/google/molly/proprietary/vendor/lib/libwvdrm_L1.so:system/vendor/lib/libwvdrm_L1.so \
-    vendor/google/molly/proprietary/vendor/lib/libwvm.so:system/vendor/lib/libwvm.so \
-    vendor/google/molly/proprietary/vendor/lib/mediadrm/libDxModularPluginNv.so:system/vendor/lib/mediadrm/libDxModularPluginNv.so \
-    vendor/google/molly/proprietary/vendor/lib/mediadrm/libwvdrmengine.so:system/vendor/lib/mediadrm/libwvdrmengine.so
+    vendor/google/molly/proprietary/vendor/firmware/mrvl/sd8797_uapsta.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mrvl/sd8797_uapsta.bin \
+    vendor/google/molly/proprietary/vendor/firmware/mrvl/txpower_JP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mrvl/txpower_JP.bin \
+    vendor/google/molly/proprietary/vendor/firmware/mrvl/txpower_US.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mrvl/txpower_US.bin \
+    vendor/google/molly/proprietary/vendor/lib/drm/libdrmwvmplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/drm/libdrmwvmplugin.so \
+    vendor/google/molly/proprietary/vendor/lib/libWVStreamControlAPI_L1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libWVStreamControlAPI_L1.so \
+    vendor/google/molly/proprietary/vendor/lib/libwvdrm_L1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwvdrm_L1.so \
+    vendor/google/molly/proprietary/vendor/lib/libwvm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwvm.so \
+    vendor/google/molly/proprietary/vendor/lib/mediadrm/libDxModularPluginNv.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediadrm/libDxModularPluginNv.so \
+    vendor/google/molly/proprietary/vendor/lib/mediadrm/libwvdrmengine.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediadrm/libwvdrmengine.so
 
 PRODUCT_PACKAGES += \
     libnvos \
